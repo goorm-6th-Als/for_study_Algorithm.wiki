@@ -44,6 +44,8 @@
             <br />
             <a href="https://github.com/qkrwlstn1">qkrwlstn1</a>
         </td>
+</tr>
+<tr>
         <td align="center" width="130px">
             <a href="https://github.com/ssssuji"><img height="100px" width="100px" src="https://avatars.githubusercontent.com/u/104208670?v=4"/></a>
             <br />
