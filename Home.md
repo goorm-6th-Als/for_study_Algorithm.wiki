@@ -26,9 +26,8 @@
 ### 누적 합
 ### 수학
 ### 시간 복잡도 O(n)
-
+---
 ## Our Team 😁
-
 
 <table>
     <tr height="140px">
