@@ -18,7 +18,7 @@
 ### 그리디
 ### 해시
 ### 문자열
-### [이분탐색](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89#%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89--%EC%9D%B4%EB%B6%84-%ED%83%90%EC%83%89binary-search)
+### [이분탐색](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%9D%B4%EB%B6%84-%ED%83%90%EC%83%89)
 ### 브루트포스
 ### [동적계획법 DP](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/DP-%5BDynamic-Programming%5D)
 ### 비트 마스킹
