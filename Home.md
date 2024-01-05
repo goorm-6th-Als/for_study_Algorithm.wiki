@@ -17,7 +17,7 @@
 ### 문자열
 ### 이분탐색
 ### 브루트포스
-### 동적계획법 DP
+### [동적계획법 DP](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/DP-%5BDynamic-Programming%5D)
 ### 비트 마스킹
 ### 투포인터
 ### 누적 합
