@@ -25,7 +25,7 @@
 ### 투포인터
 ### 누적 합
 ### 수학
-### 시간 복잡도 O(n)
+### [시간 복잡도 O(n)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-O(n))
 ---
 ## Our Team 😁
 
