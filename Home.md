@@ -1,14 +1,14 @@
-# 알고리즘 정보들을 정리합니다.
+# 알고리즘 및 CS 정보들을 정리합니다. 📕
 
-> 알고리즘 문제 풀이 중 어려움을 느꼈을때 자료를 찾아 정리합니다.
-
-<br>
-
+> 알고리즘 문제 풀이 중 어려움을 느꼈을때 자료를 찾아 정리합니다. <br>
+> 스스로 학습하고 작성하여 퀄리티를 올립시당 😁 <br>
 > 팀원의 자료에 추가할때는 + 를 활용합니다.
 
+#### [CS 면접 질문 대비링크](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/CS-%EC%A7%80%EC%8B%9D)
+
 <br>
 
-## 알고리즘 목차
+## 알고리즘 목차 🧠
 ### 구현
 ### [그래프](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/BFS,-DFS)
 > BFS, DFS, 백트래킹, 다익스트라
@@ -26,6 +26,9 @@
 ### 누적 합
 ### 수학
 ### [시간 복잡도 O(n)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-O(n))
+
+
+###
 ---
 ## Our Team 😁
 
