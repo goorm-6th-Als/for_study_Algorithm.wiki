@@ -30,9 +30,13 @@
 ## 백준 완전탐색
 <img src="https://d2gd6pc034wcta.cloudfront.net/tier/12.svg" width="20" height="20"> [연구소](https://www.acmicpc.net/problem/14502)<br>
 
+<img src="https://d2gd6pc034wcta.cloudfront.net/tier/11.svg" width="20" height="20"> [치킨 배달](https://www.acmicpc.net/problem/15686)<br>
+
 <img src="https://d2gd6pc034wcta.cloudfront.net/tier/9.svg" width="20" height="20"> [부분수열의 합](https://www.acmicpc.net/problem/1182)<br>
 
 <img src="https://d2gd6pc034wcta.cloudfront.net/tier/9.svg" width="20" height="20"> [사탕 게임](https://www.acmicpc.net/problem/3085)<br>
+
+<img src="https://d2gd6pc034wcta.cloudfront.net/tier/9.svg" width="20" height="20"> [차이를 최대로](https://www.acmicpc.net/problem/10819)<br>
 
 <img src="https://d2gd6pc034wcta.cloudfront.net/tier/7.svg" width="20" height="20"> [체스판 다시 칠하기](https://www.acmicpc.net/problem/1018)<br>
 
