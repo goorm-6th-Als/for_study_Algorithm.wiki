@@ -12,7 +12,7 @@
 ### 구현
 ### [그래프](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/BFS,-DFS)
 > BFS, DFS, 백트래킹, 다익스트라
-### [완전 탐색](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%99%84%EC%A0%84%ED%83%90%EC%83%89)
+### [완전 탐색](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%99%84%EC%A0%84%ED%83%90%EC%83%89-(Exhaustive-search))
 > 조합
 > 순열
 ### 그리디
