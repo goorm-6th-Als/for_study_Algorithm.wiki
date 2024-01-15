@@ -4,7 +4,7 @@
 - 직관적이어서 이해하기 쉽고 문제의 정확한 결과값을 얻어낼 수 있는 가장 확실하며 기초적인 방법이다.
 - 경우의 수에 따라 실행 시간이 비례하기 때문에 입력 값의 범위가 작은 경우 유용하다.<br><br>
 
-# 완전탐색 기법
+## 완전탐색 기법
 
 ### 1. Brute Force
 - 단순히 반복문과 조건문으로 모든 경우를 만들어 답을 구하는 방법이다.
@@ -25,4 +25,17 @@
 - 서로 다른 N개를 일렬로 나열하는 순열의 경우의 수는 N!이므로 완전탐색을 이용하기 위해서는 N이 한자리 수 정도는 되어야 한다. 
 
 ### 5. 너비 우선 탐색(BFS), 깊이 우선 탐색(DFS)
-- [Click! 친절한 설명 보러 가기 ^3^](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/BFS,-DFS)
+- [Click! 친절한 설명 보러 가기 ^3^](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/BFS,-DFS)<br><br>
+
+## 백준 완전탐색
+<img src="https://d2gd6pc034wcta.cloudfront.net/tier/12.svg" width="20" height="20"> [연구소](https://www.acmicpc.net/problem/14502)<br>
+
+<img src="https://d2gd6pc034wcta.cloudfront.net/tier/9.svg" width="20" height="20"> [부분수열의 합](https://www.acmicpc.net/problem/1182)<br>
+
+<img src="https://d2gd6pc034wcta.cloudfront.net/tier/9.svg" width="20" height="20"> [사탕 게임](https://www.acmicpc.net/problem/3085)<br>
+
+<img src="https://d2gd6pc034wcta.cloudfront.net/tier/7.svg" width="20" height="20"> [체스판 다시 칠하기](https://www.acmicpc.net/problem/1018)<br>
+
+<img src="https://d2gd6pc034wcta.cloudfront.net/tier/5.svg" width="20" height="20"> [유레카 이론](https://www.acmicpc.net/problem/10448)<br>
+
+<img src="https://d2gd6pc034wcta.cloudfront.net/tier/4.svg" width="20" height="20"> [분해합](https://www.acmicpc.net/problem/2231)<br>
