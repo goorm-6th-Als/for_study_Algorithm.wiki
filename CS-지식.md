@@ -5,8 +5,21 @@
 ### [OOP란?](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/OOP%EB%9E%80%3F)
 
 
+## 자료구조
+### 연결리스트(Linked Lists)
+### 트리, 트라이(Tries), 그래프
+### 스택 & 큐
+### 힙(Heaps)
+### Vector / ArrayList
+### 해시테이블
 
 
+## 개념
+### 비트 조작(Bit Manipulation)
+### 메모리 (스택 vs 힙)
+### 재귀
+### [DP (다이나믹 프로그래밍)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/DP-%5BDynamic-Programming%5D)
+### [big-O (시간과 공간 개념)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-O(n))
 
 
 
