@@ -26,7 +26,7 @@
 ### 누적 합
 ### 수학
 ### 정렬
->선택, 삽입, 버블, 합병, 퀵, 힙
+>[선택](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC(Selection-sort)), 삽입, 버블, 합병, 퀵, 힙
 ### [시간 복잡도 O(n)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-O(n))
 
 
