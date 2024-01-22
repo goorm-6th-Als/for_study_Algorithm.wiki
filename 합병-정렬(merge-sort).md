@@ -39,13 +39,13 @@
 ## 합병 정렬의 특징
 * 단점
 1. 만약 레코드를 배열(Array)로 구성하면, 임시 배열이 필요하다.
-2. 제자리 정렬(in-place sorting)이 아니다.
+2. [제자리 정렬(in-place sorting)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%A0%9C%EC%9E%90%EB%A6%AC-%EC%A0%95%EB%A0%AC(Inplace-algorithm))이 아니다.
 3. 레크드들의 크기가 큰 경우에는 이동 횟수가 많으므로 매우 큰 시간적 낭비를 초래한다.
 * 장점
 1. 안정적인 정렬 방법
 2. 데이터의 분포에 영향을 덜 받는다. 즉, 입력 데이터가 무엇이든 간에 정렬되는 시간은 동일하다. (O(nlog₂n)로 동일)
 3. 만약 레코드를 연결 리스트(Linked List)로 구성하면, 링크 인덱스만 변경되므로 데이터의 이동은 무시할 수 있을 정도로 작아진다.
-4. 제자리 정렬(in-place sorting)로 구현할 수 있다.
+4. [제자리 정렬(in-place sorting)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%A0%9C%EC%9E%90%EB%A6%AC-%EC%A0%95%EB%A0%AC(Inplace-algorithm))로 구현할 수 있다.
 5. 따라서 크기가 큰 레코드를 정렬할 경우에 연결 리스트를 사용한다면, 합병 정렬은 퀵 정렬을 포함한 다른 어떤 졍렬 방법보다 효율적이다.
 ## 합병 정렬(merge sort)의 시간복잡도
 ![sort-time-complexity](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/75283640/defa2dc2-072c-49df-bc26-e90ba7cc9159)
