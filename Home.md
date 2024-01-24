@@ -26,7 +26,12 @@
 ### 누적 합
 ### 수학
 ### 정렬
->[선택](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC(Selection-sort)), 삽입, 버블, [합병](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%ED%95%A9%EB%B3%91-%EC%A0%95%EB%A0%AC(merge-sort)), 퀵, 힙
+>[선택](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%84%A0%ED%83%9D-%EC%A0%95%EB%A0%AC(Selection-sort)), 
+[삽입](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%82%BD%EC%9E%85-%EC%A0%95%EB%A0%AC(insertion-sort)),
+ 버블, 
+[합병](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%ED%95%A9%EB%B3%91-%EC%A0%95%EB%A0%AC(merge-sort)), 
+퀵, 
+힙
 ### [시간 복잡도 O(n)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-O(n))
 
 
