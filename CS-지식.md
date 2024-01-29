@@ -3,7 +3,7 @@
 ### 📕 BookName : 혼자 공부하는 컴퓨터구조 + 운영체제 
 <br>
 
-Chapter 04 CPU와 작동 원리
+[Chapter 04 CPU와 작동 원리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-04-CPU%EC%99%80-%EC%9E%91%EB%8F%99-%EC%9B%90%EB%A6%AC)
 
 Chapter 05 CPU 성능 향상 기법
 
