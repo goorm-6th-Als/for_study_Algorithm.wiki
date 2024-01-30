@@ -21,17 +21,21 @@
 - 메모리와 <b>주고받을 값(데이터와 명령어)</b>을 저장한다.<br>
 - 메모리에 쓰고 싶은 값이나 메모리로부터 전달받은 값은 메모리 버퍼 레지스터를 거치게 된다.<br><br>
 
-프로그램을 실행하기 위해 프로그램 카운터에 1000이 저장된다.<br>
-이는ㄴ 메모리에서 가져올 명령어가 1000번지에 있다는 걸 의미한다.
-<img width="738" alt="1" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/3bc3475d-1154-47e3-8eb7-24d1c62dbb5b">
-
-
-<img width="662" alt="2" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/e5923159-f5f5-4ecb-a28c-c3d1a16f60f0">
-
-
-<img width="654" alt="3" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/5e6be805-1b57-4510-b17d-da254ebb01f3">
-
-<img width="484" alt="4" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/0b3960bc-b9b9-48f5-a514-f1ee14e8ec68">
+> ### ❗️ 위 레지스터에 값이 담기는 과정<br>
+> (1) 프로그램을 실행하기 위해 프로그램 카운터에 1000이 저장된다. 이는 메모리에서 가져올 명령어가 1000번지에 있다는 걸 의미한다.
+> <img width="748" alt="0" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/098ac401-d15f-4437-8c29-52f216796746"><br>
+>
+> (2) 1000번지를 읽어 들이기 위해 주소 버스로 1000번지를 내보낸다. 메모리 주소 레지스터에 1000이 저장된다.<br>
+> <img width="738" alt="1" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/a4015c56-aed4-441d-8f28-8ca5f87e0bfb"><br>
+>
+> (3) 메모리 주소 레지스터 값은 제어 버스와 주소 버스를 통해 메모리로 보내지고, 메모리 1000번지에 저장된 값은 데이터 버스를 통해 메모리 버퍼 레지스터로 전달된다. 프로그램 카운터가 증가되어 다음 명령어를 읽어 들일 준비를 한다.<br>
+> <img width="662" alt="2" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/54ffe35f-0dd7-4045-ae5f-88cca678c803"><br>
+>
+> (4) 메모리 버퍼 레지스터에 저장된 값이 명령어 레지스터로 이동한다.<br>
+> <img width="654" alt="3" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/5aab09ae-e360-40f1-abfd-1314521e15e0"><br>
+>
+> (5) CPU 속 프로그램 카운터는 지속적으로 증가하기 때문에 계속해서 다음 명령어를 읽어 들일 준비를 한다.<br>
+> <img width="484" alt="4" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/0b3960bc-b9b9-48f5-a514-f1ee14e8ec68">
 
 
 
