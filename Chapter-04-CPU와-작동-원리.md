@@ -61,7 +61,7 @@
 (명령어는 연산 코드와 오퍼랜드로 이루어져 있으며, 오퍼랜드 필드에 메모리의 주소가 담길 때도 있음.)<br>
 <img width="608" alt="6" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/b53dea1d-25aa-48fc-9041-ec48f6b375be"><br><br>
 변위 주소 지정 방식을 사용하는 명령어는 연산 코드 필드, 레지스터 필드, 오퍼랜드 필드가 있다.<br>
-<img width="909" alt="7" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/1e978e94-72d2-4a37-9302-ad47efd54ad8"><br><br>
+<img width="909" alt="7" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/728a532b-783f-43f5-9b45-197aa201c887"><br><br>
 이때, 어떤 레지스터를 더하는지에 따라 아래 두 지정 방식으로 나뉜다.<br>
 
 ### 상대 주소 지정 방식
