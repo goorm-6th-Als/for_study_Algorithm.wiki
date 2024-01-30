@@ -76,7 +76,7 @@
 - 이때 베이스 레지스터는 '기준 주소', 오프랜드는 '기준 주소로부터 떨어진 거리'로서의 역할을 한다.
 - 즉, 기준 주소로부터 얼마나 떨어져 있는 주소에 접근할 것인지를 연산하는 방식이다.
 > ex) 베이스 레지스터 값이 200이고 오퍼랜드의 값이 40이라면 '기준 주소 200번지로부터 40만큼 떨어진 240번지'로 접근<br>
-> <img width="632" alt="9" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/1a9df9f3-c03e-49a6-a11a-28a582013d7f"><br>
+> <img width="632" alt="9" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/1a9df9f3-c03e-49a6-a11a-28a582013d7f"><br><br>
 
 ## 04-3 명령어 사이클과 인터럽트
 
