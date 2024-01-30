@@ -111,7 +111,7 @@ CPU에 의해 발생하는 인터럽트 _ex) 프로그래밍상의 오류_
 
 _본래 수행하던 작업으로 어떻게 되돌아오지?_<br>
 CPU는 인터럽트 서비스 루틴을 실행하기 전에 프로그램 카운터 값 등 현재 프로그램을 재개하기 위해 필요한 모든 내용을 스택에 백업합니다!<br>
-![스택에 저장](github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/b5695d71-aa5d-46f1-9e9e-aa6454beacc4)<br><br>
+![스택에 저장](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/b5695d71-aa5d-46f1-9e9e-aa6454beacc4)<br><br>
 
 ### 예외의 종류
 * 폴트: 예외를 처리한 직후 예외가 발생한 명령어부터 실행을 재개하는 예외
