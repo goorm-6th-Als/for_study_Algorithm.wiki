@@ -126,13 +126,18 @@ CPU 내부에 여러 개의 명령어 파이프라인을 포함한 구조를 슈
 
 <img width="688" alt="스크린샷 2024-02-01 오전 9 16 15" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/9a2414c3-d882-47b1-a21a-0a86297bd945">
 
-# 슈퍼 파이프 라인
+# 슈퍼파이프라인
 
-파이프 라인의 한 단계를 세분화 하여 한 클록 당 여러 명령어를 수
+파이프 라인의 한 단계를 세분화 하여 한 클록 당 여러 명령어를 수 할수 있습니다.
 
-![슈퍼 파이프 라인](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FMkQeV%2FbtrdDxc6B3z%2FAl80JTQ13IFnqNKkwKdcok%2Fimg.png)
+![슈퍼파이프라인](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FMkQeV%2FbtrdDxc6B3z%2FAl80JTQ13IFnqNKkwKdcok%2Fimg.png)
+
+# 슈퍼파이프라인 슈퍼스칼라
+
+![슈퍼파이프라인 슈퍼스칼라](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fb3X3Vs%2FbtrdERWyBwW%2FvB8gleNzvyZIhr3jxxbkz1%2Fimg.png)
 
 # 비순차적 명령어 처리
+
 비순차적 명령어 처리는 명령어의 순서가 순처적으로 이루어지지 않는 처리 방법을 뜻합니다.
 ```
 m(1) <- 100
@@ -148,5 +153,9 @@ m(4) <- 100
 m(5) <- 200
 m(3) <- m(1)+m(2)
 ```
+
+위와 같이 명령어가 이동을 하면 m1과 m2의 명령어가 다 처리하는 동안 기다리지 않고, 다른 명령어를 실행시킬 수 있다.
+
+CPU는 어떤 명령어가 데이터 의존성을 가지는 지 판단을 할수 있을 경우, 사용이 가능한 처리 방식이다.
 
 </detail>
