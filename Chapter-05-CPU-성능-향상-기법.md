@@ -166,7 +166,7 @@ CPU는 어떤 명령어가 데이터 의존성을 가지는 지 판단을 할수
 </details>
 
 # 05-3 CISC와 RISC
-
+<details>
 ## 1. 명령어 집합
 
 * 명령어 집합 이란 CPU가 이해할 수 있는 명령어들의 모음이다. 
@@ -178,7 +178,7 @@ CPU는 어떤 명령어가 데이터 의존성을 가지는 지 판단을 할수
 
 > 이해할 수 있는 명령어가 다르기 때문에 서로를 이해할 수 없기 때문이다.
 
-> 동일한 소스 코드를 작성하고 ISA가 다른 컴퓨터에서 어셈블리어로 컴파일하면 아래와 같은 결과를 얻을 수 있다
+> 동일한 소스 코드를 작성하고 ISA가 다른 컴퓨터에서 [어셈블리어](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%96%B4%EC%85%88%EB%B8%94%EB%A6%AC%EC%96%B4)로 컴파일하면 아래와 같은 결과를 얻을 수 있다
 ![스크린샷 2024-02-01 182829](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/75283640/b31317da-9a53-4e15-a783-3ff2a79a40db)
 
 
@@ -224,3 +224,4 @@ CISC에서 사람들은 이렇게 느꼈습니다
 
 ### CISC와 RISC의 차이
 ![스크린샷 2024-02-01 192454](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/75283640/0679bed5-f2b0-4471-9816-fb21cf125aa2)
+</details>
