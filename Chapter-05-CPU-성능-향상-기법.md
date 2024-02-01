@@ -90,10 +90,11 @@ ex) 워드 프로그램에서 사용자로부터 입력받은 내용을 화면�
 명령어 병렬 처리 기법은 명령어 파이프 라이닝, 슈퍼스칼라, 비순차적 명령어 처리 등이 있다.
 
 ## 명령어가 처리되는 과정
-1. 명령어 인출(Instruction Fetch): 명령어 주소를 계산하고 그 주소에 가서 명령어를 가져오는 단계
+
+1. 명령어 인출(Instruction Fetch): 명령어 주소를 계산하고 그 주소에 가서 명령어를 가져옴
 2. 명령어 해석(Instruction Decode): 어떻게 수행, 행위, 동작시킬지 결정
-3. 명령어 실행(Execute Instruction): Date operation을 해서 피연산자를 operation(=연산) 시켜줍니다.
-4. 결과 저장(Write Back):  Operand address calcution과 Operand store. 연산을 했으면 그 결과를 어디에 저장할 것인지에 대한 동작을 수행합니다.
+3. 명령어 실행(Execute Instruction): 연산을 수행
+4. 결과 저장(Write Back):  연산 결과를 어디에 저장할 것인지에 대한 동작을 수행
 
 전공책에 따라 처리되는 과정이 다를 수 있습니다.
 
