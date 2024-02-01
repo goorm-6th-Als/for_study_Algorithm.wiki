@@ -161,4 +161,6 @@ m(3) <- m(1)+m(2)
 
 CPU는 어떤 명령어가 데이터 의존성을 가지는 지 판단을 할수 있을 경우, 사용이 가능한 처리 방식이다.
 
+### 이미지 출처
+- Ardor IT's Devlog](https://ardor-dev.tistory.com/29#google_vignette)`
 </detail>
