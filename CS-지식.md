@@ -7,7 +7,7 @@
 
 [Chapter 05 CPU 성능 향상 기법](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-05-CPU-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81-%EA%B8%B0%EB%B2%95)
 
-Chapter 06 메모리와 캐시 메모리
+[Chapter 06 메모리와 캐시 메모리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/06-RAM%EC%9D%98-%ED%8A%B9%EC%A7%95%EA%B3%BC-%EC%A2%85%EB%A5%98Chapter-06-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%99%80-%EC%BA%90%EC%8B%9C-%EB%A9%94%EB%AA%A8%EB%A6%AC)
 
 Chapter 07 보조기억장치
 
