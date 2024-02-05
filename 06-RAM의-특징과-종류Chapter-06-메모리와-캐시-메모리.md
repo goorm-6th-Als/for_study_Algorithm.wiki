@@ -5,6 +5,7 @@
 ### 우리가 실행하는 모든 프로그램은 RAM에 저장되어 있다.
 _-> DRAM, SRAM, SDRAM, DDR, SDRAM 등 다양한 형태의 저장소가 존재한다._
 
+
    * **RAM?** : 실행할 프로그램의 명령어와 데이터가 저장되어 있는 메모리, 전원을 끄면 데이터가 사라지므로 *휘발성 저장 장치* 라고한다.
    * **ROM?** : RAM과 대비되는 특징으로 전원이 꺼져도 내용이 유지되는 저장 장치를 *비 휘발성 저장 장치*라고 한다. 하드나 SSD, USB가 여기 해당한다.
 
@@ -101,7 +102,7 @@ MMU 안에는 '재배치 레지스터'가 존재하는데 이 값을 논리주�
 베이스 레지스터가 주소의 가장 작은 값이라면, 한계 레지스터는 최대값입니다. <br>
 범위를 정하게 되어 프로그램을 나누고, 만약 범위를 벗어난다면 인터럽트(트랩)을 발생시켜 중단합니다. <br>
 
-![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/4965d341-12ae-4492-957d-8604fa62b6d8)
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/b252a40c-0c09-411b-bcd2-e94ba2b349b9)
 
 </details>
 
