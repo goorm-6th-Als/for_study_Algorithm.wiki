@@ -88,13 +88,11 @@ MMU 안에는 '재배치 레지스터'가 존재하는데 이 값을 논리주�
 예를 들어 프로세스가 3400번지고, 재배치 레지스터가(베이스 레지스터) 15000이라면 메모리에는 18400이라는 주소가 들어갑니다. <br>
 베이스 레지스터는 결국 실행중인 프로그램의 가장 작은 물리주소를 저장합니다.
 
-![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/14812a30-581f-4990-acc6-1f89e8b43619)
-
-
-
 ### 따라서 사용자 프로그램은 절대로 실제적인 물리주소에 접근하지 않습니다.
 
 **하지만 위 같은 방식이면 불안정한 명령이 실행될 수도 있습니다.**
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/14812a30-581f-4990-acc6-1f89e8b43619)
 
 ![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/a1e0b550-4f54-458c-a82f-bd76c16ce8ad)
 
