@@ -9,7 +9,7 @@
 
 [Chapter 06 메모리와 캐시 메모리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-06-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%99%80-%EC%BA%90%EC%8B%9C-%EB%A9%94%EB%AA%A8%EB%A6%AC)
 
-Chapter 07 보조기억장치
+[Chapter 07 보조기억장치](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-07-%EB%B3%B4%EC%A1%B0%EA%B8%B0%EC%96%B5%EC%9E%A5%EC%B9%98)
 
 Chapter 09 운영체제 시작하기
 
