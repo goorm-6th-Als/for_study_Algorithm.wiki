@@ -110,20 +110,32 @@ RAID의 레벨에는 대표적으로 RAID 0, RAID 1, RAID 2, RAID 3, RAID 4, RAI
 
 여러 개의 보조기억장치에 데이터를 단순히 나누어 저장하는 방식입니다.
 
+하드 디스크 네 개로 구성한다고 가정해 봅시다
+
 <img width="561" alt="스크린샷 2024-02-07 오후 12 44 23" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f0025e47-9b12-4277-b13f-f5ca5ae5889f">
+
+데이트를 저장할 때 각 하드 디스크에 번갈아 가며 데이터를 저장합니다. 
+
+즉 저당되는 데이터가 하드 디스크 개수만큼 나누어 저장되는 겁니다.
 
 <img width="606" alt="스크린샷 2024-02-07 오후 12 45 11" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/356025d2-dc23-4a1b-a0b3-45d45b7d9da4">
 
+이때 마치 줄무늬처럼 분산되어 저장된 데이터를 **스트라입**이라 하고, 분산하여 저장하는 것을 **스트라이핑**이라고 합니다.
+
 <img width="469" alt="스크린샷 2024-02-07 오후 12 46 23" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/a05f4232-2ce5-4990-b071-fb1413109403">
 
+CPU가 동시에 접근을 할수 있기 때문에 한 개의 저장 장치를 쓰는 것 보다, 4개의 저장장치를 사용하므로 이론상 4배 빨라집니다.
+
 <img width="422" alt="스크린샷 2024-02-07 오후 12 47 37" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/9b3e9684-dcf5-4636-962d-7c334dc71cd4">
+
+위와 같이 하나의 하드 디스크가 고장이 나면, 모든 하드 디스크에 정보를 읽어 드려올수 없는 문제점이 발생합니다
 
 ### RAID 1
 
 RAID0에서 복사본을 만드는 방식입니다. 미러링 이라고도 한다.
 데이터를 쓸 때 원본과 복사본 두 군데에서 읽어오기 때문에 시간이 오래 걸린다.
 
-<img width="1259" alt="스크린샷 2024-02-07 오후 12 48 46" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f61f0325-f20d-4096-9444-d204507febd5">
+<img width="1259" alt="스크린샷 2024-02-07 오후 12 48 46" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f61f0325-f20d-4096-9444-d204507febd5">'
 
 ### RAID 4
 
