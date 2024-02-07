@@ -151,11 +151,17 @@ RAID 4의 병목 현상을 해소하여 가가 하드디스크에 패리티를 �
 
 <img width="581" alt="스크린샷 2024-02-07 오후 1 02 52" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/438d6142-eab8-44bb-b882-3d58d767c753">
 
+RAID 4의 메모리에 접근을 하면, 패리티 저장소에 계속 접근을 하여야 해서 병목 현상이 발생한다는 문제가 있습니다.
+
 <img width="607" alt="스크린샷 2024-02-07 오후 1 03 32" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f424b139-07e1-45ae-807c-cf25b7fb82fa">
+
+RAID 5에서는 패리티 정보를 각각 저장소에 하나씩 저장하여 병목현상을 해결하였습니다.
 
 ### RAID 6
 
 RAID 5와 구조가 비슷하나, 하드디스크에 서로 다른 2개의 패리티를 두는 방식
+
+오류를 검출하고 복구할 수 있는 수단이 두개가 있어 RAID 4, RAID 5의 보다는 안정한 구성이라고 보수 있지만 패리티가 2개 이므로 RAID 5보다 느리다.
 
 <img width="576" alt="스크린샷 2024-02-07 오후 1 03 59" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/246a09e8-988d-4dc5-ab50-0789b7a3d739">
 
