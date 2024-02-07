@@ -33,8 +33,16 @@
 
 하드디스크는 자성 물질로 덮인 플래터를 회전 시키고, 그위에 헤드를 접근시켜 플래터 표면을 자기 배열을 변경하는 방식으로 읽거나 저장한다.
 
+<img width="434" alt="스크린샷 2024-02-07 오후 12 26 02" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/fb008d78-3600-4b80-bbc0-4407972ed7fc">
+
 - 탐색 시간: 접근하려는 데이터가 저장된 트랙까지 헤드를 이동시키는 시간
+
+<img width="438" alt="스크린샷 2024-02-07 오후 12 27 27" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/8d849d07-5adc-4c66-a3e7-d0461dcd5deb">
+
 - 회전 지연: 헤드가 있는 곳으로 플래터를 회전시키는 시간
+
+<img width="380" alt="스크린샷 2024-02-07 오후 12 28 51" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/a553f8fe-e5f4-4810-bdbe-c0e78b989e1c">
+
 - 전송 시간: 하드 디스크와 컴퓨터 간에 데이터를 전송하는 시간
 
 ### 플래시 메모리
@@ -42,6 +50,8 @@
 플래시 메모리는 전기적으로 데이터를 읽고 쓸 수 있는 반도체 기반의 저장 장치입니다.
 
 #### 플래시 메모리의 단위
+
+<img width="521" alt="스크린샷 2024-02-07 오후 12 30 38" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/96db0773-3cb5-4971-ba97-0d560021d4e1">
 
 - 셀 : 플래시 메모리에서 데이터를 저장하는 가장 작은 단위
 - 데이터: 셀을 모아놓은 저장소
@@ -72,7 +82,11 @@ SLC 타입은 회사에서 많이 사용하고, MLC와 TLC는 가정에서 사�
 - Valid 상태 : 이미 유효한 데이터를 저장하고 있는 상태
 - Invalid 상태 : 쓰레기값이라 부르는 유효하지 않은 데이터를 저장하고 있는 상태
 
-가비지 컬레션을 통해 쓰레기값을 정리한다.
+<img width="616" alt="스크린샷 2024-02-07 오후 12 31 37" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f6aa239f-ea9f-4b45-933a-ca601dd3ad6e">
+
+<img width="484" alt="스크린샷 2024-02-07 오후 12 32 17" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/9068b59c-4caa-414e-8bfb-046f7b77a95d">
+
+**가비지 컬레션**을 통해 쓰레기값을 정리한다.
 
 1. 유효한 페이지들만을 새로운 블록으로 복사한다.
 2. 기존의 블록을 상제한다.
