@@ -135,7 +135,7 @@ CPU가 동시에 접근을 할수 있기 때문에 한 개의 저장 장치를 �
 RAID0에서 복사본을 만드는 방식입니다. 미러링 이라고도 한다.
 데이터를 쓸 때 원본과 복사본 두 군데에서 읽어오기 때문에 시간이 오래 걸린다.
 
-<img width="1259" alt="스크린샷 2024-02-07 오후 12 48 46" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f61f0325-f20d-4096-9444-d204507febd5">'
+<img width="1259" alt="스크린샷 2024-02-07 오후 12 48 46" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f61f0325-f20d-4096-9444-d204507febd5">
 
 ### RAID 4
 
