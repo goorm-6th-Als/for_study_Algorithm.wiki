@@ -21,9 +21,12 @@
 
 #### 하드 디스크의 저장 단위
 
+<img width="648" alt="스크린샷 2024-02-07 오후 12 21 34" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/e774f3e1-d433-42ae-a955-1f02b5b979f3">
+
+<img width="796" alt="스크린샷 2024-02-07 오후 12 23 38" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/bcb30a6e-1523-464a-b322-06eea4e40ac8">
+
 - 트랙 : 플래터를 여러 동심원으로 나누었을 떄 그중 하나의 링
 - 섹터 : 트랙을 중심점을 기준으로 나누었을 때의 한 조각
-- 클러스터 : 두 개 이상의 섹터의 묶음
 - 실린더 : 여러 겹의 플래터 상에서 같은 트랙이 위치한 곳을 모아 연결한 논리적 단위
 
 #### 하드 디스크의 작동 원리
