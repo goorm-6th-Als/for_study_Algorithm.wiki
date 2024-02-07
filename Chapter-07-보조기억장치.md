@@ -95,7 +95,7 @@ SLC 타입은 회사에서 많이 사용하고, MLC와 TLC는 가정에서 사�
 
 # 7-2 RAID의 정의와 종류
 <details>
-<summary>보조 기억 장치</summary>
+<summary>RAID</summary>
 
 ## RAID란?
 
