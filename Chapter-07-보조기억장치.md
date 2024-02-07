@@ -110,9 +110,20 @@ RAID의 레벨에는 대표적으로 RAID 0, RAID 1, RAID 2, RAID 3, RAID 4, RAI
 
 여러 개의 보조기억장치에 데이터를 단순히 나누어 저장하는 방식입니다.
 
+<img width="561" alt="스크린샷 2024-02-07 오후 12 44 23" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f0025e47-9b12-4277-b13f-f5ca5ae5889f">
+
+<img width="606" alt="스크린샷 2024-02-07 오후 12 45 11" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/356025d2-dc23-4a1b-a0b3-45d45b7d9da4">
+
+<img width="469" alt="스크린샷 2024-02-07 오후 12 46 23" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/a05f4232-2ce5-4990-b071-fb1413109403">
+
+<img width="422" alt="스크린샷 2024-02-07 오후 12 47 37" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/9b3e9684-dcf5-4636-962d-7c334dc71cd4">
+
 ### RAID 1
 
-RAID0에서 복사본을 만드는 방식입니다.
+RAID0에서 복사본을 만드는 방식입니다. 미러링 이라고도 한다.
+데이터를 쓸 때 원본과 복사본 두 군데에서 읽어오기 때문에 시간이 오래 걸린다.
+
+<img width="1259" alt="스크린샷 2024-02-07 오후 12 48 46" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f61f0325-f20d-4096-9444-d204507febd5">
 
 ### RAID 4
 
@@ -120,12 +131,20 @@ RAID0에서 복사본을 만드는 방식입니다.
 
 패리티비트 : 오류를 검출하고 복구하기 위한 정보
 
+<img width="1288" alt="스크린샷 2024-02-07 오후 1 01 50" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/dd787a6d-e833-4eb9-adff-4a8d5d9f9f27">
+
 ### RAID 5
 
 RAID 4의 병목 현상을 해소하여 가가 하드디스크에 패리티를 저장하는 방식
 
+<img width="581" alt="스크린샷 2024-02-07 오후 1 02 52" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/438d6142-eab8-44bb-b882-3d58d767c753">
+
+<img width="607" alt="스크린샷 2024-02-07 오후 1 03 32" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/f424b139-07e1-45ae-807c-cf25b7fb82fa">
+
 ### RAID 6
 
 RAID 5와 구조가 비슷하나, 하드디스크에 서로 다른 2개의 패리티를 두는 방식
+
+<img width="576" alt="스크린샷 2024-02-07 오후 1 03 59" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/246a09e8-988d-4dc5-ab50-0789b7a3d739">
 
 </details>
