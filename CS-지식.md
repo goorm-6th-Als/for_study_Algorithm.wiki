@@ -13,7 +13,7 @@
 
 [Chapter 09 운영체제 시작하기](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-09-운영체제-시작하기)
 
-[Chapter 10 프로세스와 스레드](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/10%E2%80%901-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%9D%98-%EA%B0%9C%EC%9A%94)
+[Chapter 10 프로세스와 스레드](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-10-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%99%80-%EC%8A%A4%EB%A0%88%EB%93%9C)
 
 Chapter 11 CPU 스케줄링
 
