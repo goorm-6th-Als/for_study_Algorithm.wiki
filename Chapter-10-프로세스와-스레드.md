@@ -1,3 +1,6 @@
+# 10‐1 프로세스의 개요
+<details >
+
 # 실행중인 프로그램 == 프로세스
 
 ![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fl2AUN%2FbtsEJcGvecU%2FLm1k4fivpbXVGQEMjckxWk%2Fimg.png)
@@ -142,5 +145,4 @@ ex) 입출력 장치를 사용하기 위해 기다리는 상태, CPU를 사용�
 일반적으로 힙 영역은 낮은 주소 -> 높은 주소로 할당
 일반적으로 스택 영역은 높은 주소 -> 낮은 주소로 할당
 
-
-***
+</details>
