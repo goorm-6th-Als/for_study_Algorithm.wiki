@@ -249,6 +249,6 @@ fork 와 exec 를 이용하여 생성합니다.
 
 * 하지만 자원을 공유하는 것은 장점이기도 하지만 하나의 스레드가 공유 자원에 영향을 줄만큼 문제가 생긴다면 모든 스레드를 쓸 수 없게 돼버리기 때문에 조심해서 써야 할 것이다.
 
+</details>
 
 ![스크린샷 2024-02-14 230843](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/75283640/4df12501-ae51-4718-9147-92060c64b2ad)
-</details>
