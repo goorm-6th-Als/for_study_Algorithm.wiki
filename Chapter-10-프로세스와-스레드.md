@@ -212,4 +212,6 @@ fork 와 exec 를 이용하여 생성합니다.
   - fork: 부모의 프로세스를 복사하여 자식 프로세스를 생성
   - exec: 같은 주소 공간을 가진 자신 복제 프로세스를 만듦
 
+<img width="1281" alt="스크린샷 2024-02-14 오후 2 01 17" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/4fd1c689-eae5-4e85-9f19-95a15268e31a">
+
 </details>
