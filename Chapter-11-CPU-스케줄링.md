@@ -213,7 +213,8 @@ CPU가 올바르게 자원을 배분하도록 운영체제는 **PCB**에 우선�
 
 ![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/108870712/dc5b6965-ecc7-4be0-80b7-e6e630fa974c)
 
-- 문제점 : 기아(starvation) 현상. 우선순위 높은 프로세스만 계속 실행, 낮은건 준비큐에 먼저 삽입도 실행 연기
+- 문제점 : 기아(starvation) 현상. 우선순위 높은 프로세스만 계속 실행, 낮은건 준비큐에 먼저 삽입돼도 실행 연기
+
 -> aging기법 : 오랫동안 대기한 프로세스의 우선순위를 점차 높임
 
 
