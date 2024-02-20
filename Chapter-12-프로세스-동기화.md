@@ -17,6 +17,8 @@
 
 - 실행 순서 제어
 
+<img width="754" alt="스크린샷 2024-02-20 오후 4 46 16" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/de35143a-e58f-44ca-9c72-13fc0436634b">
+
 Book.txt 을 파일에 내용을 작성하거나, 가져오는 프로세스인 Writer, Reader 프로세스가 있다고 가정을 해봅시다.
 
 이 두 프로세스는 동시에 실행이 되어서는 안됩니다. Writer 프로세스가 실행이 끝나고, Reader 프로세스가 실행이 되어야 하듯이 실행의 순서를 의미합니다.
@@ -26,6 +28,10 @@ Book.txt 을 파일에 내용을 작성하거나, 가져오는 프로세스인 W
 공유가 불가능한 동시 사용을 피하기 위해 사용하는 알고리즘
 
 하나의 프로세스가 접근해 있는 자원에 다른 프로세스가 접근하지 못하게 해야하는 것이 **상호 배제를 위한 동기화**입니다.
+
+<img width="1161" alt="스크린샷 2024-02-20 오후 4 59 40" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/ffc5946a-8c76-4024-822a-65cd27331d24">
+
+<img width="1214" alt="스크린샷 2024-02-20 오후 5 00 04" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/30b1938b-8d57-4352-8b9c-55c4b3775f07">
 
 위의 동기화를 지키지 못하면, 10만원이 있는 통장에 동시 5만원 3만원을 입금하면 원하는 값은 18만원이 오지 않고, 13만원이 출력될 수 도 있습니다. 
 
