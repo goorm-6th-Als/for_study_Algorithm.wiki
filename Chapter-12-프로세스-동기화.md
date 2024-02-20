@@ -4,7 +4,6 @@
 <summary>
 동기화
 </summary>
-<br>
 
 ## 동기화 정의
 
