@@ -21,6 +21,7 @@
 > 순열
 ### [그리디](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EA%B7%B8%EB%A6%AC%EB%94%94)
 ### [해시](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%ED%95%B4%EC%8B%9C(HASH))
+### 트리
 ### 문자열
 ### [이분탐색](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%9D%B4%EB%B6%84-%ED%83%90%EC%83%89)
 ### 브루트포스
