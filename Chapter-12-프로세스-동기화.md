@@ -83,4 +83,12 @@ Book.txt 을 파일에 내용을 작성하거나, 가져오는 프로세스인 W
 </details>
 
 # 12-2 동기화 기법
-<details></details>
+<details>
+## 뮤텍스 락
+상호 배제를 위한 동기화 도구<br><br>
+뮤텍스 락은 하나의 전역 변수와 두 개의 함수로 구현 가능<br>
+* 자물쇠 역할: 프로세스들이 공유하는 전역 변수 **lock**
+* 임계 구역을 잠그는 역할: **acquire** 함수
+* 임계 구역의 잠금을 해제하는 역할: **release** 함수
+![스크린샷 2024-02-22 120050](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/9dc4b5b6-8021-4157-a449-9d1ddc97d791)
+</details>
