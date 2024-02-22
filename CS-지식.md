@@ -19,7 +19,7 @@
 
 [Chapter 12 프로세스 동기화](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-12-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94)
 
-Chapter 13 교착 상태
+[Chapter 13 교착 상태](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-13-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C)
 
 Chapter 14 가상 메모리
 
