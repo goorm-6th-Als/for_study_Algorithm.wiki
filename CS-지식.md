@@ -38,7 +38,7 @@ Chapter 14 가상 메모리
 ### 스택 & 큐
 ### 힙(Heaps)
 ### Vector / ArrayList
-### 해시테이블
+### [해시](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%ED%95%B4%EC%8B%9C(HASH))
 
 
 ## 개념
