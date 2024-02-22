@@ -112,6 +112,9 @@ Book.txt 을 파일에 내용을 작성하거나, 가져오는 프로세스인 W
 공유 자원이 없는 경우, 프로세스는 무한히 반복하며 S 확인 -> CPU 주기 낭비<br>
 ![스크린샷 2024-02-22 122623](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/9b782375-f89f-4839-a1c4-318ea3e2658a)
 <br>
+ex) 공유 자원 2개, 프로세스 3개
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/5282d816-a198-49b8-a9b4-eb99eb9764e4)
+<br><br>
 ### 프로세스의 순서를 제어하기 위한 세마포
 S를 0으로 두고 먼저 실행할 프로세스 뒤에 signal 함수, 다음에 실행할 프로세스 앞에 wait 함수룰 붙임
 ![스크린샷 2024-02-22 122941](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/1cf6ddd4-bce0-49a5-8f6a-756d13ddb99d)
