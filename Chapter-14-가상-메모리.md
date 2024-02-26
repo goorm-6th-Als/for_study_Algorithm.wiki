@@ -42,7 +42,7 @@
 <img width="500" alt="스크린샷 2024-02-26 13 44 16" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/4b23e6fc-6e54-4042-8bc4-4ddb95188c1d"><br><br>
 
 외부 단편화를 해결할 수 있는 대표적인 방안은 메모리를 <b>압축(=메모리 조각 모음)</b>하는 것이다.<br>
-이는 메모리 내의 프로세스를 재배치하여 흩어져 있는 빈 공간들을 하나의 큰 공간으로 만드는 방법이다.<br>
+이는 메모리 내의 프로세스를 재배치하여 흩어져 있는 빈 공간들을 하나의 큰 공간으로 만드는 방식이다.<br>
 
 <img width="600" alt="스크린샷 2024-02-26 17 27 00" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/0f06b238-4ec5-4190-8d67-7dbbb3430d51"><br><br>
 
