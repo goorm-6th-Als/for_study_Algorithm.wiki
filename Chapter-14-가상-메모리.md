@@ -35,7 +35,7 @@
 따라서 프로세스를 할당하기 어려울 만큼 작은 메모리 공간들로 인해 메모리가 낭비되는 현상인 <b>외부 단편화</b>가 발생한다.<br>
 <img width="500" alt="스크린샷 2024-02-26 13 44 16" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/4b23e6fc-6e54-4042-8bc4-4ddb95188c1d"><br><br>
 
-외부 단편화를 해결할
+외부 단편화를 해결할..더보기
 
 
 
