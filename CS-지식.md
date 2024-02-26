@@ -21,7 +21,7 @@
 
 [Chapter 13 교착 상태](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-13-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C)
 
-Chapter 14 가상 메모리
+[Chapter 14 가상 메모리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-14-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C)
 
 ---
 ## 예상 면접 질문
