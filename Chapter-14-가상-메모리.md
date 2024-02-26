@@ -13,11 +13,11 @@
 > <b>스왑 영역:</b> 면접 대기실<br>
 > <b>메모리:</b> 면접장<br><br>
 > <b>스왑 인:</b> 대기실에서 면접장 이동 (내 차례다! 들어가자~)<br>
-> <b>스왑 아웃:</b> 면접 다 보고 대기실로 이동 (휴... 드디어 끝났네)<br>
+> <b>스왑 아웃:</b> 면접 다 보고 대기실로 이동 (휴... 드디어 끝났네)
 
 <img width="700" alt="스크린샷 2024-02-26 11 22 19" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/d1512fa4-a250-450b-af3c-d5b14ed016d9"><br><br>
 
-스와핑 이용 시, 요구되는 메모리 공간의 크기가 실제 메모리보다 큰 경우에도 프로세스를 동시 실행할 수 있다.<br>
+스와핑 이용 시, 요구되는 메모리 공간의 크기가 실제 메모리보다 큰 경우에도 프로세스를 동시 실행할 수 있다.<br><br>
 <img width="700" alt="스크린샷 2024-02-26 11 40 21" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/750e0040-6199-4f26-8897-feb1e48a864f"><br><br>
 
 ### 2. 메모리 할당
@@ -33,7 +33,9 @@
 ### 3. 외부 단편화
 위처럼 프로세스가 연속적으로 메모리에 할당되는 환경에서는 실행되고 종료되기를 반복하며 메모리 사이사이 빈 공간들이 생긴다.<br>
 따라서 프로세스를 할당하기 어려울 만큼 작은 메모리 공간들로 인해 메모리가 낭비되는 현상인 <b>외부 단편화</b>가 발생한다.<br>
-<img width="500" alt="스크린샷 2024-02-26 13 44 16" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/4b23e6fc-6e54-4042-8bc4-4ddb95188c1d">
+<img width="500" alt="스크린샷 2024-02-26 13 44 16" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/4b23e6fc-6e54-4042-8bc4-4ddb95188c1d"><br><br>
+
+외부 단편화를 해결할
 
 
 
