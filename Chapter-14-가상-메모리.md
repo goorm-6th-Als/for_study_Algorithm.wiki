@@ -134,4 +134,153 @@ r(Read)w(Write)x(eXecute)의 조합으로 읽기, 쓰기, 실행하기 권한의
 ## 14-3 페이지 교체와 프레임 할당
 
 <details>
+
+### 페이지를 어떻게 관리하는가?
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/2422bbc1-3c35-453d-842b-eb43061e10fb)
+
+<br>
+
+* 앞선 내용을 통해서 가상 메모리를 이용하여 더 큰 프로세스를 사용하는 페이징에 대해서 알게 되었습니다.
+* 이번 장에서는 페이지들을 어떻게 **효율적으로 관리하고 할당하는지** 운영체제는 어떻게 수행하는지 알아보겠숩니다 ^_____^
+
+---
+
+### 요구 페이징
+
+* 유효 비트를 통해서 메모리에 적재하는 기법
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/79dce822-cfeb-4296-806e-b866862327bf)
+
+<br>
+
+* 순수 요구 페이징 : 아무런 메모리가 없이 실행하면 페이지 폴트가 발생하고, 어느정도 페이지가 적재된 이후로 폴트 발생이 적어지는 기법
+* _**요구하지 않을때는 메모리를 비어두는 방식입니다.**_
+* 그렇다면 안정적으로 페이징 시스템을 동작하려면??
+
+<br>
+
+### 1. 페이지 교체
+
+* 페이지 교체 : 메모리는 언젠가 가득차게 됩니다. 그렇다면 당장 급한 페이지가 있다면 메모리 속 페이지를 보조기억장치로 보내야겠죠.
+* 페이지 교체 알고리즘 : 효율적으로 관리하기 위해 알고리즘을 사용합니다. **페이지 폴트가 적어야 효율적으로 스왑**한것으로 판단합니다.
+* 페이지 폴트 횟수 : 페이지 참조열을 통해 알 수 있습니다.
+
+<br>
+
+### 페이지 참조열 : 연속된 페이지를 생략한 페이지열.
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/bec11c78-4ac7-47d7-bf94-6fb96c8575db)
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/862b163d-507b-46f4-8696-30195030c635)
+* 연속된 페이지를 생략하는 이유는 **중복된 페이지**는 페이지 폴트를 발생하지 않기 때문입니다. 2-> 2로 바꾸어도 폴트는 발생하지 않겠죠.
+
+---
+
+### 페이지 교체 알고리즘
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/933ac3b2-363f-46d9-8174-6154751432e9)
+
+* 단순하게 먼저 들어온 페이지로 교체하는 알고리즘, 다만 내내 실행해야하는 페이지가 존재할 수 있어 성능적으로 훌륭하진 않습니다.
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/e0a5cba3-ad80-4cf3-90f1-d3bc91dd2563)
+
+### 2차 기회 페이지 교체 알고리즘
+
+* 개선하기 위해 나온 방식은, 한번 더 기회를 줘서 **참조비트**로 확인을 해줍니다. **참조비트가 1**인 경우는 CPU에 접근했다는 의미로, 중요하다고 생각하면 좋습니다.
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/46510365-dc14-4113-8534-b88ac3969b73)
+
+
+<br>
+
+---
+
+### 최적 페이지 교체 알고리즘
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/0803289f-8532-44b4-8e62-ea9a6af5f6e3)
+
+* 페이지 참조율을 확인해서 **페이지 폴트 빈도가 가장 적습니다**.
+* 앞으로 오랫동안 사용되지 않을 페이지를 예측해서 스왑하기 때문에 성능은 뛰어나지만 구현이 굉장히 어렵습니다.
+* 다른 페이지 알고리즘을 평가하기 위한 **이론적인 척도**라고 이해하면 됩니다.
+
+---
+
+### LRU 페이지 교체 알고리즘
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/cf2f2749-44aa-4c43-aa78-f4509d1ca11c)
+
+* 최근에 **사용되지 않은 페이지는 앞으로도** 조금 덜 사용되지 않을까..? 로 접근한 방식
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/13ccdf2b-deb1-47ef-8265-48997042e6c3)
+
+---
+
+## 스래싱과 프레임 할당
+
+* 페이지 폴트는 단순히 알고리즘 때문은 아닙니다.
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/86f81bdc-afb5-420e-96ef-e75bce5e0a14)
+
+* 페이지 폴트가 자주 발생한다면 성능에 악영향을 주어 CPU의 이용률이 떨어지게 됩니다.
+* 페이징 교체에 시간이 너무 많이 들어 성능이 저해되는 문제를 **스래싱** 이라고 합니다.
+<br>
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/7216f620-e56f-45e2-8127-c6e8f0f9e514)
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/b6f106e4-b786-445b-a0b7-043f2baa240d)
+
+<br>
+
+### 프레임 할당 방식
+
+* 우리가 알고리즘을 해결할때 각자 필요에 맞게 난이도를 설정하듯 프로세스별로 요구하는 프레임양이 존재할겁니다.
+* 요구하는 프레임을 해결하기 위해 두가지 할당 방식이 존재하는데
+
+### 균등 할당
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/27873c98-0837-4712-a9e7-d7f1cbe99b04)
+
+
+### 비례 할당
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/e2a2f6ae-5df2-4a8e-8a48-b96cb7fbe33a)
+
+### 작업 집합 모델
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/16677696-a382-45a2-aa6f-0a965c063c35)
+
+* 참조 지역성 원리처럼 CPU는 특정 시간대에 집중적으로 할당하게 되는데 
+* 이를 활용해서 cpu가 주로 참조한 페이지 개수만큼만 할당하면 된다. 를 기반으로 나온 모델입니다.
+* 정리하면 **프로세스가 일정 시간 동안 참조한 페이지 집합**을 기억해서 빈번한 페이지 교체를 방지합니다.
+
+<br>
+
+### 작업 집합 구하기
+
+_ 그쪽도 자겁직학.. 자겁집학.. 작업집팍.. 자걱치료과를 아는지~_
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/86bb9f5a-1abd-4a3f-9f59-8dccf1e67a84)
+
+* ㅎㅎ;ㅎㅋ 제성합니다 😹 내용이 길어서 졸릴까바..
+
+---
+
+### 작업 집합을 구하려면
+
+1. 프로세스가 참조한 페이지가 무엇인지.
+2. 시간 간격이 어떻게 되는지 알아야합니다.
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/eb0a77c0-b2cb-42e6-9c0f-4d4d5c1836cb)
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/0b172aa4-6f1a-4138-86a6-73fed7d1a89c)
+
+---
+
+### 페이지 폴트 빈도
+
+1. 페이지 폴트율이 너무 **높으면** 그 프로세스는 **너무 적은** 프레임을 갖고 있다.
+2. 페이지 폴트율이 너무 **낮으면** 그 프로세스는 **너무 많은** 프레임을 갖고 있다.
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/bd1dd8d2-4847-4242-b4c6-f20a964f162a)
+
+![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/96505736/d23349d7-b27e-4b05-908d-90bf5d6d78f6)
+
+* 페이지 폴트 빈도를 통해서 배분할 프레임을 결정하는것으로 생각하시면 됩니다.
+* 상한선과 하한선을 정해서 그 내부 범위 안에서만 할당하는거죠. -> 동적 할당 방식이라고도 합니다.
+
+
 </details>
