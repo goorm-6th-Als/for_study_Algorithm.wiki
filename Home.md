@@ -6,13 +6,25 @@
 > 팀원의 자료에 추가할때는 + 를 활용합니다.
 >
 
-## CS 면접 페이지 💨
+## CS 페이지 💨
 
-#### [CS 면접 질문 대비링크](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/CS-%EC%A7%80%EC%8B%9D)
+#### [CS 링크](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/CS-%EC%A7%80%EC%8B%9D)
+
+<br>
+
+## CS 문제 🎯
+
+#### [CS 문제 링크](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/CS-%EB%AC%B8%EC%A0%9C-%E2%9C%A8)
 
 <br>
 
 ## 알고리즘 목차 🧠
+<details>
+
+<summary>
+👇👇👇
+</summary>
+
 ### 구현
 ### [그래프](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/BFS,-DFS)
 > BFS, DFS, 백트래킹, 다익스트라
@@ -40,6 +52,7 @@
 힙
 ### [시간 복잡도 O(n)](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84-O(n))
 
+</details>
 
 ###
 ---
