@@ -13,7 +13,7 @@
 [Chapter 04 CPU와 작동 원리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-04-CPU%EC%99%80-%EC%9E%91%EB%8F%99-%EC%9B%90%EB%A6%AC-%EB%AC%B8%EC%A0%9C)
 
 
-[Chapter 05 CPU 성능 향상 기법]()
+[Chapter 05 CPU 성능 향상 기법](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-05-CPU-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81-%EA%B8%B0%EB%B2%95-%EB%AC%B8%EC%A0%9C)
 
 [Chapter 06 메모리와 캐시 메모리]()
 
