@@ -28,7 +28,8 @@
 
 빈 칸에 들어갈 단어를 적어주세요.
 
-<img width="6592" alt="FigJam basics (3)" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/75283640/18d4170b-b631-4e24-83fe-c44f88ef2268">
+<img width="6592" alt="FigJam basics (5)" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/75283640/f28ace78-022a-4aa1-84aa-4a248d20bb0d">
+
 
 <details><summary>답</summary>
 멀티코어, 멀티스레드
