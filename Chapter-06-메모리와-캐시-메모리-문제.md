@@ -32,14 +32,15 @@
 보조 기억 장치, 레지스터, 메모리, 캐시 메모리
 ```
 
-<img width="729" alt="스크린샷 2024-03-11 오후 10 11 26" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/92d18a13-eea4-44e2-b53a-eec1244f85ac">
+<img width="664" alt="스크린샷 2024-03-12 오후 5 31 26" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/df34c04c-bee8-48d2-9874-0da4aa2d5b78">
+
 
 <details>
 <summary>
 정답
 </summary>
 
-<img width="473" alt="스크린샷 2024-03-12 오후 12 35 03" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/a445d812-595d-4ea8-b51c-84974fab9e19">
+<img width="654" alt="스크린샷 2024-03-12 오후 5 31 52" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/53739820/fa3399c2-c7a7-48f8-a340-3e046889756b">
 
 </details>
 
