@@ -19,7 +19,7 @@
 
 [Chapter 07 보조기억장치](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-07-%EB%B3%B4%EC%A1%B0%EA%B8%B0%EC%96%B5%EC%9E%A5%EC%B9%98-%EB%AC%B8%EC%A0%9C)
 
-[Chapter 09 운영체제 시작하기]()
+[Chapter 09 운영체제 시작하기](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-09-%EB%B3%B4%EC%A1%B0%EA%B8%B0%EC%96%B5%EC%9E%A5%EC%B9%98-%EB%AC%B8%EC%A0%9C)
 
 [Chapter 10 프로세스와 스레드]()
 
