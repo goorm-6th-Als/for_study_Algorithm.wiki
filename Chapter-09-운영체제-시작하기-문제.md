@@ -39,7 +39,7 @@ Android: 🤖📱
 <br>
 
 #### [문제 3번] <br>
-운영체제 **서비스를 제공받기 위한 방법**으로서, 빈칸에 들어갈 말은 무엇일까요?<br>
+**운영체제 서비스를 제공받기 위한 방법**으로서, 빈칸에 들어갈 말은 무엇일까요?<br>
 <img width="800" alt="스크린샷 2024-03-18 16 16 52" src="https://github.com/goorm-study-ALs/for_study_Algorithm/assets/109202222/4c05ab30-b61c-4c64-a176-179d083ca742"><br>
 <details>
 <summary>
