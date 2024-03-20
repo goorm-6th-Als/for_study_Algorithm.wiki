@@ -21,7 +21,7 @@
 
 [Chapter 09 운영체제 시작하기](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-09-%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EB%AC%B8%EC%A0%9C)
 
-[Chapter 10 프로세스와 스레드]()
+[Chapter 10 프로세스와 스레드](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-10-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%99%80-%EC%8A%A4%EB%A0%88%EB%93%9C-%EB%AC%B8%EC%A0%9C)
 
 [Chapter 11 CPU 스케줄링]()
 
