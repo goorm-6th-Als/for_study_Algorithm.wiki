@@ -63,7 +63,7 @@
 ![스크린샷 2024-03-19 220418](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/1d88e474-4e02-4460-ab25-c0a4a9c4ad44)
 <br> _길을 걷는 현빈의 모습_ <br><br>
 
-자신과의 권태기에 빠진 현빈은 우울하게 길을 걷던 중, 머리부터 발끝까지 마음에 쏙 드는 마네킹을 발견한다. <br>
+자신과의 권태에 빠진 현빈은 우울하게 길을 걷던 중, 머리부터 발끝까지 마음에 쏙 드는 마네킹을 발견한다. <br>
 <br>
 
 ![스크린샷 2024-03-19 221155](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/32b9b1b7-88f3-4b07-bb1c-4923401b21a6)
