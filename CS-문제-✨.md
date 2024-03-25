@@ -23,7 +23,7 @@
 
 [Chapter 10 프로세스와 스레드](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-10-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%99%80-%EC%8A%A4%EB%A0%88%EB%93%9C-%EB%AC%B8%EC%A0%9C)
 
-[Chapter 11 CPU 스케줄링]()
+[Chapter 11 CPU 스케줄링](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-11-CPU-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%EB%AC%B8%EC%A0%9C)
 
 [Chapter 12 프로세스 동기화]()
 
