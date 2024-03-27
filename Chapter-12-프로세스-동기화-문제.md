@@ -30,7 +30,7 @@ acquire 함수는 임계 구역이 잠겨 있는지를 **반복적으로 확인*
 <summary>
 정답
 </summary>
-<b>while</b><br><br>
+<b>while</b><br>
 acquire 함수는 임계 구역 진입 전, 구역이 잠겨 있을 경우 반복적으로 lock을 확인합니다.
 </details>
 <br>
