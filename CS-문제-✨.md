@@ -24,7 +24,7 @@
 
 [Chapter 11 CPU 스케줄링](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-11-CPU-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%EB%AC%B8%EC%A0%9C)
 
-[Chapter 12 프로세스 동기화](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-12-CPU-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%EB%AC%B8%EC%A0%9C)
+[Chapter 12 프로세스 동기화](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-12-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94-%EB%AC%B8%EC%A0%9C)
 
 [Chapter 13 교착 상태]()
 
