@@ -12,7 +12,6 @@
 
 [Chapter 04 CPU와 작동 원리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-04-CPU%EC%99%80-%EC%9E%91%EB%8F%99-%EC%9B%90%EB%A6%AC-%EB%AC%B8%EC%A0%9C)
 
-
 [Chapter 05 CPU 성능 향상 기법](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-05-CPU-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81-%EA%B8%B0%EB%B2%95-%EB%AC%B8%EC%A0%9C)
 
 [Chapter 06 메모리와 캐시 메모리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-06-%EB%A9%94%EB%AA%A8%EB%A6%AC%EC%99%80-%EC%BA%90%EC%8B%9C-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%AC%B8%EC%A0%9C)
@@ -25,7 +24,7 @@
 
 [Chapter 11 CPU 스케줄링](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-11-CPU-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%EB%AC%B8%EC%A0%9C)
 
-[Chapter 12 프로세스 동기화]()
+[Chapter 12 프로세스 동기화](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-12-CPU-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%EB%AC%B8%EC%A0%9C)
 
 [Chapter 13 교착 상태]()
 
