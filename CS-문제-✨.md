@@ -28,6 +28,6 @@
 
 [Chapter 13 교착 상태](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-13-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C-%EB%AC%B8%EC%A0%9C)
 
-[Chapter 14 가상 메모리]()
+[Chapter 14 가상 메모리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-14-%EA%B0%80%EC%83%81-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%AC%B8%EC%A0%9C)
 
 </details>
