@@ -102,3 +102,21 @@ FIFO는 First-In-First-Out 이다.<br>
 ![image](https://github.com/goorm-study-ALs/for_study_Algorithm/assets/104208670/a5fa78ad-8f54-4fe1-aba1-025cfe2d0c72)
 
 </details>
+<br>
+***
+<br>
+**Q5.** 다음 빈칸을 채워라.
+```
+[...]은 페이지가 필요할 때에만 메모리에 적재하는 기법이다.
+[...]에는 FIFO, 최적, LRU 페이지 교체 알고리즘 등이 있다.
+[...]이란 지나치게 빈번한 페이지 교체로 인해 CPU 이용률이 낮아지는 문제를 뜻한다.
+프레임 할당 방식에는 균등 할당과 [...] 할당, 작업 집합 모델 기반과 [...] 폴트율 기반 프레임 할당 방식이 있다.
+```
+<br>
+<details>
+<summary>
+정답
+</summary>
+요구 페이징, 페이지 교체 알고리즘, 스레싱, 비례, 페이지 <br>
+
+</details>
