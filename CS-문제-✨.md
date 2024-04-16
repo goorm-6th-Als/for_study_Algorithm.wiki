@@ -1,6 +1,6 @@
 # 배운 내용을 문제로🔓 만들어 복습합시당 🤗
 
-📕 BookName : 혼자 공부하는 컴퓨터구조 + 운영체제
+### 📕 BookName : 혼자 공부하는 컴퓨터구조 + 운영체제
 
 [Chapter 04 CPU와 작동 원리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-04-CPU%EC%99%80-%EC%9E%91%EB%8F%99-%EC%9B%90%EB%A6%AC-%EB%AC%B8%EC%A0%9C)
 
