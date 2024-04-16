@@ -1,14 +1,6 @@
 # 배운 내용을 문제로🔓 만들어 복습합시당 🤗
 
-<br>
-
-<details>
-
-<summary>
- 📕 BookName : 혼자 공부하는 컴퓨터구조 + 운영체제
-</summary>
-
-<br>
+📕 BookName : 혼자 공부하는 컴퓨터구조 + 운영체제
 
 [Chapter 04 CPU와 작동 원리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-04-CPU%EC%99%80-%EC%9E%91%EB%8F%99-%EC%9B%90%EB%A6%AC-%EB%AC%B8%EC%A0%9C)
 
@@ -29,5 +21,3 @@
 [Chapter 13 교착 상태](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-13-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C-%EB%AC%B8%EC%A0%9C)
 
 [Chapter 14 가상 메모리](https://github.com/goorm-study-ALs/for_study_Algorithm/wiki/Chapter-14-%EA%B0%80%EC%83%81-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%AC%B8%EC%A0%9C)
-
-</details>
